@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Sens 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>ELITE SENS <span class="year">2026</span></h1>
+            <div id="status-scan" class="scanning">INICIANDO PROTOCOLO DE BUSCA...</div>
+        </header>
+
+        <main id="painel-resultado" class="glass-effect">
+            <h2 id="titulo-marca">AGUARDE...</h2>
+            
+            <div id="corpo-sens">
+                <!-- As sensibilidades aparecerão aqui automaticamente -->
+                <div class="loader"></div>
+            </div>
+        </main>
+
+        <section class="selection">
+            <p>SELECIONE OUTRO DISPOSITIVO:</p>
+            <div class="grid-marcas">
+                <button class="btn-marca" onclick="gerarSens('Samsung')">SAMSUNG</button>
+                <button class="btn-marca" onclick="gerarSens('iPhone')">IPHONE</button>
+                <button class="btn-marca" onclick="gerarSens('Xiaomi')">XIAOMI</button>
+                <button class="btn-marca" onclick="gerarSens('Motorola')">MOTOROLA</button>
+            </div>
+        </section>
+
+        <footer>
+            <p>SISTEMA ANTI-BAN ATIVO v4.0</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

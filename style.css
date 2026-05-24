@@ -1,0 +1,158 @@
+/* Importando fonte gamer futurista */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    /* Imagem de fundo que você escolheu */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('fundo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Container Principal com efeito de Vidro */
+.container {
+    width: 90%;
+    max-width: 380px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(0, 255, 204, 0.3);
+    border-radius: 30px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), inset 0 0 20px rgba(0, 255, 204, 0.1);
+}
+
+/* Título com Brilho Neon */
+h1 {
+    font-size: 22px;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+}
+
+.year {
+    color: #00ffcc;
+}
+
+#status-scan {
+    font-size: 9px;
+    margin-top: 5px;
+    margin-bottom: 25px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.scanning {
+    color: #ff0055;
+    animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.2; }
+    100% { opacity: 1; }
+}
+
+/* Painel de Resultados */
+#painel-resultado {
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 20px;
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #00ffcc;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* Itens da Sensibilidade */
+.item-sens {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.item-sens:last-child {
+    border-bottom: none;
+}
+
+.item-sens span:first-child {
+    font-size: 11px;
+    color: #aaa;
+    text-transform: uppercase;
+}
+
+.valor {
+    color: #00ffcc;
+    font-weight: bold;
+    font-size: 16px;
+    text-shadow: 0 0 5px rgba(0, 255, 204, 0.5);
+}
+
+/* Botões de Seleção */
+.grid-marcas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.btn-marca {
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(0, 255, 204, 0.4);
+    color: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-marca:hover, .btn-marca:active {
+    background: #00ffcc;
+    color: #000;
+    box-shadow: 0 0 20px #00ffcc;
+    transform: translateY(-2px);
+}
+
+/* Loader de Carregamento */
+.loader {
+    border: 3px solid rgba(0, 255, 204, 0.1);
+    border-top: 3px solid #00ffcc;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    animation: spin 0.8s linear infinite;
+    margin: 40px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 8px;
+    color: rgba(255, 255, 255, 0.3);
+    letter-spacing: 1px;
+}
